@@ -1,1 +1,27 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TgTube</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<header>
+  <form id="search"><input id="q" type="search" placeholder="Search videos" aria-label="Search videos"></form>
+  <button id="account">Connect Google</button>
+</header>
+<form id="confirm" hidden><input id="code" inputmode="numeric" maxlength="6" placeholder="6-digit code"><button>Confirm</button></form>
+<section id="watch" hidden>
+  <div class="frame"><div id="player"></div></div>
+  <div class="bar"><h1 id="title"></h1><label><input type="checkbox" id="auto" checked> Autoplay</label><button id="next">Next</button></div>
+</section>
+<main id="list"></main>
+<p id="msg" role="status"></p>
+<button id="more" hidden>Load more</button>
+<nav><button data-feed="home" class="on">Home</button><button data-feed="liked">Liked</button></nav>
+<script src="app.js"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
